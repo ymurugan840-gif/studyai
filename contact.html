@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SmartStudy AI - Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="topnav">
+    <div class="brand">SmartStudy AI</div>
+    <ul class="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a class="active" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="content">
+      <h1>Contact Us</h1>
+      <p>For help, email: support@smartstudy.ai</p>
+
+      <form id="contactForm" onsubmit="return handleContact(event)">
+        <label>
+          Your name
+          <input type="text" id="name" required />
+        </label>
+        <label>
+          Your email
+          <input type="email" id="email" required />
+        </label>
+        <label>
+          Message
+          <textarea id="message" rows="4" required></textarea>
+        </label>
+        <button type="submit">Send Message</button>
+      </form>
+      <p id="contactStatus" class="muted"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SmartStudy AI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
